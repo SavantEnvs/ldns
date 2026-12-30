@@ -1,0 +1,8 @@
+$ORIGIN example.org.
+$TTL 600
+@ IN SOA ns host ( 1 2 3 4 5 )
+@ IN NS ns
+ns IN A 10.0.0.1
+www IN CNAME ns
+@ IN MX 10 mail
+a IN NSEC www A RRSIG NSEC

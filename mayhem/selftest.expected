@@ -1,0 +1,19 @@
+a: www.example.com.	300	IN	A	192.0.2.1
+aaaa: www.example.com.	300	IN	AAAA	2001:db8::1
+mx: example.com.	3600	IN	MX	10 mail.example.com.
+txt: example.com.	60	IN	TXT	"hello world"
+nsec: a.example.com.	3600	IN	NSEC	b.example.com. A MX RRSIG NSEC 
+nsec-types-1000: a.example.com.	3600	IN	NSEC	b.example.com. TYPE1000 TYPE65280 
+bad-a: error Syntax error, could not parse the RR's rdata
+soa: example.com.	3600	IN	SOA	ns.example.com. host.example.com. 1 7200 3600 1209600 300
+rdf-a: 10.1.2.3 (4 bytes)
+rdf-bad-a: rejected
+rdf-int16: 65535 (2 bytes)
+rdf-time: 20200101000000 (4 bytes)
+query-wire(29): 12 34 01 00 00 01 00 00 00 00 00 00 07 65 78 61 6d 70 6c 65 03 63 6f 6d 00 00 0f 00 01
+parsed: id=4660 rd=1 qd=1 qtype=15
+answer: www.example.com.	3600	IN	A	192.0.2.7
+truncated: rejected
+zone: 4 rrs, soa=yes
+duration: P1Y2M3DT4H5M6S
+period: 5400

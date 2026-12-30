@@ -1,0 +1,1 @@
+a.example.com. 3600 IN NSEC b.example.com. A MX RRSIG NSEC

@@ -1,0 +1,9 @@
+project: savantenvs/ldns
+target: fuzz_zone
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_zone/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_zone
+    libfuzzer: true
+    timeout: 5

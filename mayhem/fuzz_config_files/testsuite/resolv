@@ -1,0 +1,5 @@
+nameserver 192.0.2.53
+nameserver 2001:db8::53
+domain example.com
+search example.com example.org
+options edns0
